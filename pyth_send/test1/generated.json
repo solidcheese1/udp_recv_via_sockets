@@ -1,0 +1,15 @@
+{
+    "n_steps": 25,
+    "packet_size": 4,
+    "timescale": "1 ns",
+    "group_length": 10,
+    "timeout": 2,
+    "cleaning_timeout": 1,
+    "outputs": {
+        "clk_out": 1,
+        "cnt0": 5,
+        "cnt1": 5,
+        "cnt2": 5,
+        "parity": 3
+    }
+}
